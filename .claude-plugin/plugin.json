@@ -1,6 +1,7 @@
 {
   "name": "tectus-go",
-  "version": "1.0.2",
+  "displayName": "Tectus GO",
+  "version": "1.0.3",
   "description": "Review Tectus GO staffing gaps, shifts, attendance and timesheets. Coordinate authorized workforce changes with confirmation.",
   "author": {
     "name": "Tectus Protection, Inc."
