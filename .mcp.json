@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tectus-go": {
+      "type": "http",
+      "url": "https://api.tectusapp.com/mcp"
+    }
+  }
+}
